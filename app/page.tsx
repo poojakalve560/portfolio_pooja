@@ -341,7 +341,7 @@ export default function Home() {
         <motion.div className="section-heading about-heading" {...fadeUp}>
           <div>
             <p className="eyebrow">A little about me</p>
-            <h2>Curious by nature.<br />Developer by choice.</h2>
+            <h2>Curious by nature.<br />Analyst by choice.</h2>
           </div>
           <p>
             I&apos;m an aspiring Data Analyst in Indore with a foundation in Python, SQL,
@@ -490,16 +490,16 @@ export default function Home() {
 
           <div className="experience-certs">
             <motion.article className="experience-card" {...fadeUp}>
-              <div className="card-label"><BriefcaseBusiness size={18} /> Experience</div>
+              <div className="card-label"><BriefcaseBusiness size={18} /> Learning &amp; Projects</div>
               <div className="experience-row">
                 <div><span>2023 — Present</span><i /></div>
                 <div>
-                  <h3>Software Development Enthusiast</h3>
-                  <p>Academic Projects &amp; Self-Learning</p>
+                  <h3>Independent Learning &amp; Portfolio Projects</h3>
+                  <p>Personal Projects &amp; Skill Development</p>
                   <ul>
-                    <li>Building web applications with Python and JavaScript</li>
-                    <li>Integrating APIs and implementing backend logic</li>
-                    <li>Using GitHub for version control and project growth</li>
+                    <li>Analyzing structured and text-based sample datasets with Python and SQL</li>
+                    <li>Building interactive dashboards and testing machine-learning workflows</li>
+                    <li>Documenting projects and using GitHub for version control</li>
                   </ul>
                 </div>
               </div>
