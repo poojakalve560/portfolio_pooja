@@ -2,6 +2,12 @@
 
 A binary text-classification project that identifies messages as spam or ham (not spam) using TF-IDF features and Logistic Regression.
 
+## Dashboard preview
+
+![Email Spam Detection Dashboard Preview](dashboard-preview.svg)
+
+The preview shows the current generated-data evaluation output. The perfect scores are caused by template overlap between the train and test sets; this is explicitly not a real-world performance claim. Replace the dataset and re-evaluate before reporting model quality.
+
 ## Workflow
 1. Generate a labelled synthetic email dataset.
 2. Inspect and prepare the text data.
