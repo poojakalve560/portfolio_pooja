@@ -14,33 +14,36 @@ MCA graduate interested in turning data into clear, useful insights. I work with
 
 ## Featured projects
 
-### Hotel Ranking Quality & Booking Funnel Dashboard
-An analytics portfolio project using generated sample data to explore ranking position, user engagement and booking outcomes.
+### 1. [Hotel Ranking Quality & Booking Funnel Dashboard](projects/hotel-ranking-quality-dashboard/)
+An analytics project using generated sample data to explore hotel ranking position, user engagement and booking outcomes.
 
 - Booking share by rank position and cumulative top-K share
-- CTR (clicks / result impressions) and booking conversion (bookings / searches)
-- SQL joins, CTEs, window functions and an interactive dashboard
-- Dataset includes 10,000 simulated searches and 100,000 result impressions
+- CTR (**clicks / result impressions**) and booking conversion (**bookings / searches**)
+- SQL joins, CTEs, window functions and an interactive Streamlit dashboard
+- Reproducible generator for 10,000 simulated searches and 100,000 result impressions
 
-### Email Spam Detection
+### 2. [Email Spam Detection](projects/email-spam-detection/)
 A binary text-classification project using TF-IDF features and Logistic Regression.
 
 - Accuracy, precision, recall, F1-score, ROC-AUC and average precision
 - Confusion matrix and probability-threshold exploration
 - Streamlit interface for trying sample messages
 
-> **Data note:** The sample datasets in these portfolio projects are synthetic. They are created for learning and demonstration, not real users or production systems. Model metrics must be interpreted only in the context of the dataset and evaluation design.
+> **Data note:** Both project datasets are synthetic and are generated for learning and demonstration. The email text is template-based, so test metrics can be optimistic. They must not be presented as real-world or production performance.
 
 ## Other projects
 
 - [Document Q&A System](https://github.com/poojakalve560/document-qa-system) — Python and Streamlit application for asking questions about uploaded documents.
 - [AI Test Automation](https://github.com/poojakalve560/ai-test-automation)
 - [Weather Web Application](https://github.com/poojakalve560/weather-app-using-html-css-js)
+- [Frontend Developer Projects](https://github.com/poojakalve560/frontend-developer)
+- [Task Management MERN](https://github.com/poojakalve560/task-management-MERN)
+- [AIVOA Complaint Management System](https://github.com/poojakalve560/AIVOA-Complaint-Management-System)
 
 ## Education
 
 - **Master of Computer Applications (MCA)** — Sri Satya Sai University, Sehore (2022–2024), CGPA 8.0
-- **Bachelor of Science (Computer Science)** — Barkatullah University, Bhopal (2019–2022)
+- **Bachelor of Science (Computer Science)** — Barkatullah University, Bhopal (2019–2022), 66.66%
 
 ## Connect
 
