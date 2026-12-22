@@ -15,6 +15,8 @@ MCA graduate interested in turning data into clear, useful insights. I work with
 ## Featured projects
 
 ### 1. [Hotel Ranking Quality & Booking Funnel Dashboard](projects/hotel-ranking-quality-dashboard/)
+
+![Hotel Ranking Quality Dashboard Preview](projects/hotel-ranking-quality-dashboard/dashboard-preview.svg)
 An analytics project using generated sample data to explore hotel ranking position, user engagement and booking outcomes.
 
 - Booking share by rank position and cumulative top-K share
@@ -23,6 +25,8 @@ An analytics project using generated sample data to explore hotel ranking positi
 - Reproducible generator for 10,000 simulated searches and 100,000 result impressions
 
 ### 2. [Email Spam Detection](projects/email-spam-detection/)
+
+![Email Spam Detection Dashboard Preview](projects/email-spam-detection/dashboard-preview.svg)
 A binary text-classification project using TF-IDF features and Logistic Regression.
 
 - Accuracy, precision, recall, F1-score, ROC-AUC and average precision
