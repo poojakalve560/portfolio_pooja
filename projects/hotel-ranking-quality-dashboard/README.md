@@ -2,6 +2,12 @@
 
 An end-to-end analytics demo that examines how hotel result positions relate to clicks and bookings. All generated records are **synthetic** and are not real customer or booking data.
 
+## Dashboard preview
+
+![Hotel Ranking Quality Dashboard Preview](dashboard-preview.svg)
+
+The preview shows the dashboard layout and metrics computed from the generated dataset. Run the app locally for live filters and exports.
+
 ## Business questions
 - What share of bookings is attributed to each rank position?
 - How much of booking volume comes from the top 3, top 5, and top 10 positions?
