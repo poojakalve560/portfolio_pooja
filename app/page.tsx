@@ -42,74 +42,94 @@ const fadeUp = {
 const projects = [
   {
     number: "01",
+    title: "Hotel Ranking Quality Dashboard",
+    description:
+      "An analytics dashboard exploring booking share by hotel rank, click-through rate, booking conversion, and ranking-variant comparisons using generated sample data.",
+    tags: ["Python", "SQL", "Pandas", "Plotly", "Streamlit"],
+    href: "https://github.com/poojakalve560/portfolio_pooja/tree/main/projects/hotel-ranking-quality-dashboard",
+    tone: "violet",
+    icon: Database,
+  },
+  {
+    number: "02",
+    title: "Email Spam Detection",
+    description:
+      "A binary text-classification workflow using TF-IDF and Logistic Regression, with evaluation metrics, a confusion matrix, and threshold exploration.",
+    tags: ["Python", "scikit-learn", "Logistic Regression"],
+    href: "https://github.com/poojakalve560/portfolio_pooja/tree/main/projects/email-spam-detection",
+    tone: "blue",
+    icon: TerminalSquare,
+  },
+  {
+    number: "03",
+    title: "Document Q&A System",
+    description:
+      "A Python and Streamlit application for asking questions about uploaded documents and retrieving useful information.",
+    tags: ["Python", "Streamlit", "AI"],
+    href: "https://github.com/poojakalve560/document-qa-system",
+    tone: "pink",
+    icon: BookOpen,
+  },
+  {
+    number: "04",
     title: "AI Test Automation Tool",
     description:
-      "An interactive Streamlit workspace for running automation workflows with dependable validation, backend logic, and clear execution feedback.",
+      "An interactive Streamlit application with workflow-test logic, input validation, and exception handling.",
     tags: ["Python", "Streamlit", "Automation"],
     href: "https://github.com/poojakalve560/ai-test-automation",
     tone: "violet",
     icon: TerminalSquare,
   },
   {
-    number: "02",
-    title: "Weather App",
+    number: "05",
+    title: "Weather Web Application",
     description:
-      "A responsive weather experience that turns real-time REST API data into a clean, dynamic interface across screen sizes.",
-    tags: ["JavaScript", "REST API", "Responsive UI"],
+      "A responsive application using real-time weather APIs, asynchronous JavaScript, and dynamic interface updates.",
+    tags: ["JavaScript", "REST API", "HTML", "CSS"],
     href: "https://github.com/poojakalve560/weather-app-using-html-css-js",
     tone: "blue",
     icon: Sparkles,
-  },
-  {
-    number: "03",
-    title: "Document Q&A System",
-    description:
-      "A Python application focused on document processing, efficient information retrieval, and natural question handling.",
-    tags: ["Python", "NLP", "Information Retrieval"],
-    href: "https://github.com/poojakalve560/document-qa-system",
-    tone: "pink",
-    icon: BookOpen,
   },
 ];
 
 const skillGroups = [
   {
-    title: "Languages",
-    eyebrow: "I speak in",
+    title: "Programming & Analysis",
+    eyebrow: "I work with",
     icon: Code2,
-    skills: ["Python", "JavaScript", "HTML5", "CSS3"],
+    skills: ["Python", "SQL", "pandas", "NumPy"],
     className: "skill-languages",
   },
   {
-    title: "Frameworks",
-    eyebrow: "I build with",
+    title: "Analytics & Visualization",
+    eyebrow: "I present with",
     icon: Layers3,
-    skills: ["React.js", "Node.js", "Flask", "Streamlit"],
+    skills: ["Streamlit", "Plotly", "EDA", "Data Cleaning"],
     className: "skill-frameworks",
   },
   {
-    title: "Data & Tools",
-    eyebrow: "I work with",
+    title: "Machine Learning",
+    eyebrow: "I explore with",
     icon: Database,
-    skills: ["MySQL", "Git", "GitHub", "VS Code"],
+    skills: ["scikit-learn", "Logistic Regression", "Classification", "Model Evaluation"],
     className: "skill-tools",
   },
   {
-    title: "Foundations",
-    eyebrow: "I understand",
+    title: "Databases & Tools",
+    eyebrow: "I use",
     icon: TerminalSquare,
-    skills: ["OOP", "DSA", "DBMS", "REST APIs", "Operating Systems"],
+    skills: ["MySQL", "PostgreSQL", "SQLite", "Git", "Jupyter"],
     className: "skill-concepts",
   },
 ];
 
 const journey = [
   { label: "Python", year: "The foundation" },
-  { label: "Frontend", year: "Making it visible" },
-  { label: "React", year: "Building in components" },
-  { label: "APIs", year: "Connecting the dots" },
-  { label: "AI Apps", year: "Exploring what’s next" },
-  { label: "Full Stack", year: "The destination ahead" },
+  { label: "SQL", year: "Working with data" },
+  { label: "EDA", year: "Finding patterns" },
+  { label: "Dashboards", year: "Sharing insights" },
+  { label: "Machine Learning", year: "Building models" },
+  { label: "Data Science", year: "The next step" },
 ];
 
 function LogoMark() {
@@ -191,7 +211,7 @@ export default function Home() {
             transition={{ duration: 0.5 }}
           >
             <span />
-            Open to software developer roles
+            Open to entry-level Data Analyst & Junior Data Science roles
           </motion.div>
           <motion.p
             className="hero-kicker"
@@ -206,9 +226,9 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.16, duration: 0.7 }}
           >
-            I build useful things
+            I turn data into
             <br />
-            for the <em>web.</em>
+            <em>clear insights.</em>
           </motion.h1>
           <motion.p
             className="hero-description"
@@ -216,8 +236,8 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.24, duration: 0.65 }}
           >
-            Python developer &amp; frontend enthusiast who enjoys turning ideas into
-            thoughtful applications—one curious line of code at a time.
+            Aspiring Data Analyst with an MCA background. I use Python, SQL, data analysis,
+            and machine-learning fundamentals to explore data and build clear, interactive dashboards.
           </motion.p>
           <motion.div
             className="hero-actions"
@@ -308,12 +328,12 @@ export default function Home() {
 
       <section className="marquee" aria-label="Core strengths">
         <div>
-          <span>Python development</span><Sparkles />
-          <span>Thoughtful interfaces</span><Sparkles />
-          <span>API integration</span><Sparkles />
-          <span>Continuous learning</span><Sparkles />
-          <span>Python development</span><Sparkles />
-          <span>Thoughtful interfaces</span>
+          <span>Data analysis</span><Sparkles />
+          <span>Python &amp; SQL</span><Sparkles />
+          <span>Interactive dashboards</span><Sparkles />
+          <span>Machine learning</span><Sparkles />
+          <span>Data analysis</span><Sparkles />
+          <span>Python &amp; SQL</span>
         </div>
       </section>
 
@@ -324,9 +344,9 @@ export default function Home() {
             <h2>Curious by nature.<br />Developer by choice.</h2>
           </div>
           <p>
-            I&apos;m an aspiring software developer in Indore with a strong foundation
-            in Python and frontend technologies. I care about useful ideas, clean
-            interfaces, and steadily becoming better at my craft.
+            I&apos;m an aspiring Data Analyst in Indore with a foundation in Python, SQL,
+            data analysis, and machine-learning concepts. I enjoy finding patterns,
+            understanding business questions, and presenting findings clearly.
           </p>
         </motion.div>
 
@@ -334,9 +354,9 @@ export default function Home() {
           <motion.article className="about-story" {...fadeUp}>
             <span className="quote-mark">“</span>
             <p>
-              What excites me most is the moment an idea starts working—the API
-              responds, the interface comes alive, and a small problem becomes a
-              useful experience.
+              What excites me most is turning raw data into a useful answer—cleaning it,
+              finding a pattern, checking what the numbers mean, and sharing the
+              result in a dashboard that people can understand.
             </p>
             <div className="signature">
               <LogoMark />
@@ -403,7 +423,7 @@ export default function Home() {
         <motion.div className="section-heading work-heading" {...fadeUp}>
           <div>
             <p className="eyebrow">Selected work</p>
-            <h2>Projects built with<br /><em>purpose &amp; curiosity.</em></h2>
+            <h2>Data projects built with<br /><em>purpose &amp; curiosity.</em></h2>
           </div>
           <a href="https://github.com/poojakalve560" target="_blank" rel="noreferrer">
             See all on GitHub <ArrowUpRight size={17} />
@@ -451,8 +471,8 @@ export default function Home() {
               <h2>Every project adds<br />a new piece.</h2>
             </div>
             <p>
-              Since 2023, I&apos;ve been building academic and personal projects,
-              strengthening fundamentals, and moving toward full-stack development.
+              I&apos;ve been building academic and personal projects, strengthening my
+              Python and SQL skills, and learning how to turn analysis into useful insights.
             </p>
           </motion.div>
           <motion.div className="journey-track" {...fadeUp}>
@@ -510,8 +530,8 @@ export default function Home() {
             <p className="eyebrow">Have an opportunity or an idea?</p>
             <h2>Let&apos;s build something<br /><em>meaningful together.</em></h2>
             <p>
-              I&apos;m currently open to entry-level software developer roles,
-              collaborations, and conversations about technology.
+              I&apos;m currently open to entry-level Data Analyst and Junior Data Science roles,
+              collaborations, and conversations about data and technology.
             </p>
             <div className="contact-actions">
               <a className="button button-light" href="mailto:poojakalve213@gmail.com">
